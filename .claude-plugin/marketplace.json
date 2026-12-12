@@ -1,0 +1,16 @@
+{
+  "name": "skillthrift",
+  "description": "Right skill, fewer tokens.",
+  "owner": {
+    "name": "Mezbah-byte",
+    "url": "https://github.com/Mezbah-byte"
+  },
+  "plugins": [
+    {
+      "name": "skillthrift",
+      "description": "Skill router, output trimmer and skill cost report.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

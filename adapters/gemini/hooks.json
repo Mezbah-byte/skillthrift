@@ -1,0 +1,7 @@
+{
+  "hooks": {
+    "SessionStart": [{ "hooks": [{ "type": "command", "name": "skillthrift-start", "command": "node \"${extensionPath}/src/hook.js\" gemini", "timeout": 10000 }] }],
+    "BeforeAgent": [{ "hooks": [{ "type": "command", "name": "skillthrift-route", "command": "node \"${extensionPath}/src/hook.js\" gemini", "timeout": 5000 }] }],
+    "AfterTool": [{ "matcher": "run_shell_command|activate_skill", "hooks": [{ "type": "command", "name": "skillthrift-tool", "command": "node \"${extensionPath}/src/hook.js\" gemini", "timeout": 10000 }] }]
+  }
+}

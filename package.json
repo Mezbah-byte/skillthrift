@@ -1,0 +1,17 @@
+{
+  "name": "skillthrift",
+  "version": "0.1.0",
+  "description": "Finds the right installed skill for each task and spends fewer tokens doing it. For Claude Code, Codex CLI and Gemini CLI.",
+  "license": "MIT",
+  "repository": "github:Mezbah-byte/skillthrift",
+  "type": "commonjs",
+  "bin": { "skillthrift": "cli/skillthrift.js" },
+  "engines": { "node": ">=18" },
+  "files": ["cli", "src", "skills", "adapters", ".claude-plugin", ".codex-plugin", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "eval": "node scripts/eval.js",
+    "build:gemini": "node scripts/build-gemini.js"
+  },
+  "keywords": ["claude-code", "codex", "gemini-cli", "agent-skills", "skills", "tokens"]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "skillthrift",
+  "version": "0.1.0",
+  "description": "Points the agent at the right installed skill for each task, trims noisy build output, and shows what your skills cost.",
+  "author": {
+    "name": "Mezbah-byte",
+    "url": "https://github.com/Mezbah-byte"
+  },
+  "homepage": "https://github.com/Mezbah-byte/skillthrift",
+  "repository": "https://github.com/Mezbah-byte/skillthrift",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/Mezbah-byte/skillthrift#readme",
+  "supportUrl": "https://github.com/Mezbah-byte/skillthrift/issues",
+  "privacyPolicyUrl": "https://github.com/Mezbah-byte/skillthrift#privacy",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "router",
+    "tokens"
+  ],
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/src/hook.js",
+              "claude"
+            ],
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/src/hook.js",
+              "claude"
+            ],
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash|PowerShell|Skill",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/src/hook.js",
+              "claude"
+            ],
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
