@@ -39,6 +39,8 @@ Then review and trust its hooks in `/hooks`. They do not run until you do.
 gemini extensions install https://github.com/Mezbah-byte/skillthrift
 ```
 
+If it offers to use `git clone` instead, answer no and try again later. GitHub limits anonymous downloads, and a clone installs without the hooks.
+
 **ChatGPT and Gemini on the web** have no hooks, so routing cannot work there. You can paste the reply style into custom instructions: `node cli/skillthrift.js prompt full`
 
 ## Use
