@@ -1,6 +1,6 @@
 {
   "name": "skillthrift",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Finds the right installed skill for each task and spends fewer tokens doing it. For Claude Code, Codex CLI and Gemini CLI.",
   "license": "MIT",
   "repository": "github:Mezbah-byte/skillthrift",

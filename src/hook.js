@@ -36,7 +36,8 @@ function onSessionStart(input, cfg) {
 }
 
 function onPrompt(input, cfg) {
-  const prompt = String(input.prompt || '').trim();
+  // Gemini CLI can put SessionStart context in front of the first prompt.
+  const prompt = String(input.prompt || '').replace(/^\s*<hook_context>[\s\S]*?<\/hook_context>/, '').trim();
   if (!cfg.router || !prompt || /^[/!$<]/.test(prompt)) return null;
   const { log, learn, weights } = require('./stats');
   log({ type: 'prompt', session: input.session_id });

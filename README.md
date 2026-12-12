@@ -36,9 +36,7 @@ Then review and trust its hooks in `/hooks`. They do not run until you do.
 **Gemini CLI** (experimental)
 
 ```
-git clone https://github.com/Mezbah-byte/skillthrift && cd skillthrift
-npm run build:gemini
-gemini extensions install ./dist/gemini
+gemini extensions install https://github.com/Mezbah-byte/skillthrift
 ```
 
 **ChatGPT and Gemini on the web** have no hooks, so routing cannot work there. You can paste the reply style into custom instructions: `node cli/skillthrift.js prompt full`

@@ -195,3 +195,9 @@ test('stats hold no prompt text', () => {
   hook('claude', { hook_event_name: 'UserPromptSubmit', session_id: 'p', prompt: 'merge pdf files for ClientZebra' });
   assert.doesNotMatch(fs.readFileSync(path.join(S.home(), 'events.jsonl'), 'utf8'), /ClientZebra/);
 });
+
+test('hook: Gemini start context in front of the prompt does not hide the request', () => {
+  write('.gemini/skills/pdf/SKILL.md', '---\nname: pdf\ndescription: Read, merge and split PDF files.\n---\n');
+  const r = hook('gemini', { hook_event_name: 'BeforeAgent', session_id: 'g-ctx', prompt: '<hook_context>reply style</hook_context>\n\nmerge these pdf files' });
+  assert.match(r.hookSpecificOutput.additionalContext, /pdf/);
+});

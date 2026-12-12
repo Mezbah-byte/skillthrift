@@ -1,6 +1,6 @@
 {
   "name": "skillthrift",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Points the agent at the right installed skill for each task and shows what your skills cost.",
   "skills": "./skills/",
   "hooks": "./adapters/codex/hooks.json"
