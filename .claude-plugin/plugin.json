@@ -8,7 +8,7 @@
   },
   "homepage": "https://github.com/Mezbah-byte/skillthrift",
   "repository": "https://github.com/Mezbah-byte/skillthrift",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/Mezbah-byte/skillthrift#readme",
   "supportUrl": "https://github.com/Mezbah-byte/skillthrift/issues",
   "privacyPolicyUrl": "https://github.com/Mezbah-byte/skillthrift#privacy",

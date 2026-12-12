@@ -1,6 +1,6 @@
 ---
 name: mode
-description: Set reply style: off, lite, full or ultra.
+description: "Set reply style: off, lite, full or ultra."
 disable-model-invocation: true
 argument-hint: "off|lite|full|ultra"
 ---
